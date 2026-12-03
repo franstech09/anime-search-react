@@ -2,7 +2,6 @@ import { useState, useEffect } from "react";
 import SearchView from "../components/SearchView";
 import LoadingSpinner from "../components/LoadingSpinner";
 
-
 function BrowsePage() {
   const [searchQuery, setSearchQuery] = useState("");
   const [allAnimeList, setAllAnimeList] = useState([]);
@@ -54,7 +53,6 @@ function BrowsePage() {
   if (error) {
     return <p>{error}</p>;
   }
-
 
   return (
     <div>

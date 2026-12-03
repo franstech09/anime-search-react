@@ -1,16 +1,39 @@
-# React + Vite
+# anime-search-react
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+An anime website where user can browse and add anime to Watch List, using Kitsu API and Local Storage.
 
-Currently, two official plugins are available:
+Live Demo: https://jfcaabaydev.github.io/anime-search-react/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Tech Stack
 
-## React Compiler
+- HTML
+- CSS
+- JavaScript
+- React
+- Vite
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Running Locally
 
-## Expanding the ESLint configuration
+1. Install Node.js (which includes npm).
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+2. Clone the repository:
+
+```bash
+git clone https://github.com/jfcaabaydev/anime-search-react
+```
+
+3. Install Dependencies:
+
+```bash
+cd anime-search-react
+```
+
+```bash
+npm install
+```
+
+4. Start the website and Open the local URL shown in the terminal.
+
+```bash
+npm run dev
+```
