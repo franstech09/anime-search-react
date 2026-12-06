@@ -2,7 +2,7 @@
 
 An anime website where user can browse and add anime to Watch List, using Kitsu API and Local Storage.
 
-Live Demo: https://jfcaabaydev.github.io/anime-search-react/
+Live Demo: https://franstech09.github.io/anime-search-react/
 
 ## Tech Stack
 
@@ -19,7 +19,7 @@ Live Demo: https://jfcaabaydev.github.io/anime-search-react/
 2. Clone the repository:
 
 ```bash
-git clone https://github.com/jfcaabaydev/anime-search-react
+git clone https://github.com/franstech09/anime-search-react
 ```
 
 3. Install Dependencies:
